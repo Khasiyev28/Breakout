@@ -1,0 +1,174 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="ball.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+</value>
+  </data>
+  <metadata name="timer1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>25</value>
+  </metadata>
+</root>
